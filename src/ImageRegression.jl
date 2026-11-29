@@ -98,7 +98,7 @@ function get_image(filename::String, gausskernelwidth::Int, dec;
     end
     # smooth image
     if gausskernelwidth > 0
-        imfilter(f, Kernel.gaussian(gausskernelwidth))
+        f = imfilter(f, Kernel.gaussian(gausskernelwidth))
     end
     f
 end
